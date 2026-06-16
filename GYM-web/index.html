@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pulse Fitness & Performance - Premium gym offering world-class training, high-tech equipment, interactive schedules, and customized fitness coaching. Join today!">
+    <meta name="keywords" content="gym, fitness, workout, trainer, BMI calculator, class schedule, personal training, strength, yoga">
+    <meta name="author" content="Pulse Fitness">
+    <title>PULSE // Premium Fitness & Performance Gym</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="header-container">
+            <a href="#home" class="logo" id="logo-link">
+                PULSE<span class="accent-dot">.</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#features" class="nav-link">Amenities</a></li>
+                    <li><a href="#classes" class="nav-link">Classes</a></li>
+                    <li><a href="#bmi" class="nav-link">BMI Calc</a></li>
+                    <li><a href="#pricing" class="nav-link">Plans</a></li>
+                    <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                    <li><a href="#contact" class="nav-link btn-nav">Join Now</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline">CRUSH YOUR PHYSICAL LIMITS</span>
+                <h1 class="hero-title">UNLEASH THE <span class="text-gradient">BEAST</span> WITHIN</h1>
+                <p class="hero-description">Experience elite fitness coaching, state-of-the-art facilities, and a relentless community. Your peak performance starts here.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Get 3-Day Free Pass <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#classes" class="btn btn-secondary">Explore Timetable</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-number">15k+</span>
+                    <span class="stat-label">Active Members</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Expert Trainers</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Modern Equipment</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <img src="assets/about-img.png" alt="Pulse Gym Interior" class="about-img" id="about-img-view">
+                    <div class="about-badge">
+                        <span class="badge-title">EST. 2020</span>
+                        <span class="badge-subtitle">Elite Performance</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">WHO WE ARE</span>
+                    <h2 class="section-title">WE BUILD ATHLETES, NOT JUST MEMBERS</h2>
+                    <p class="about-text">At Pulse, we believe that fitness is a journey of self-mastery. We provide a premium environment designed to push you beyond your perceived boundaries. Whether you want to gain strength, shred fat, or optimize endurance, our world-class coaches and precision machines are here to support your rise.</p>
+                    
+                    <div class="about-features-list">
+                        <div class="about-feat-item">
+                            <div class="feat-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <div>
+                                <h4 class="feat-title">Results-Driven Programming</h4>
+                                <p class="feat-desc">Scientifically structured classes for absolute body recomposition.</p>
+                            </div>
+                        </div>
+                        <div class="about-feat-item">
+                            <div class="feat-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <div>
+                                <h4 class="feat-title">Premium Recovery Zone</h4>
+                                <p class="feat-desc">Post-workout cryotherapy, infrared saunas, and massage therapy rooms.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#pricing" class="btn btn-primary">Check Membership Plans</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities / Features Section -->
+    <section id="features" class="features-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">OUR AMENITIES</span>
+                <h2 class="section-title text-center">ELITE FACILITIES FOR MAXIMUM RESULTS</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h3 class="feature-card-title">Pro Strength Area</h3>
+                    <p class="feature-card-desc">Olympic lifting platforms, competition-grade plates, and heavy dumbbells up to 80kg.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h3 class="feature-card-title">Cardio & Endurance Zone</h3>
+                    <p class="feature-card-desc">Advanced screen-equipped treadmills, air-bikes, rowing machines, and stair climbers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3 class="feature-card-title">Dynamic Group Classes</h3>
+                    <p class="feature-card-desc">From intense HIIT and strength circuits to relaxing vinyasa yoga sessions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-apple-whole"></i></div>
+                    <h3 class="feature-card-title">Nutrition & Meal Plans</h3>
+                    <p class="feature-card-desc">Custom diet plans and in-house nutritionists to keep your fuel in check.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-spa"></i></div>
+                    <h3 class="feature-card-title">Cryo & Sauna Rooms</h3>
+                    <p class="feature-card-desc">Infrared saunas and cold plunges designed to cut down recovery time by half.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3 class="feature-card-title">24/7 Premium Access</h3>
+                    <p class="feature-card-desc">Train whenever you want. Fully secured keycard access at any hour of the day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Schedule Timetable -->
+    <section id="classes" class="classes-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">WORKOUT CALENDAR</span>
+                <h2 class="section-title text-center">WEEKLY CLASS TIMETABLE</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Schedule Day Selector -->
+            <div class="schedule-days" id="schedule-days-tabs">
+                <button class="day-tab active" data-day="monday">Monday</button>
+                <button class="day-tab" data-day="tuesday">Tuesday</button>
+                <button class="day-tab" data-day="wednesday">Wednesday</button>
+                <button class="day-tab" data-day="thursday">Thursday</button>
+                <button class="day-tab" data-day="friday">Friday</button>
+                <button class="day-tab" data-day="saturday">Saturday</button>
+                <button class="day-tab" data-day="sunday">Sunday</button>
+            </div>
+
+            <!-- Timetable List -->
+            <div class="schedule-wrapper">
+                <div class="schedule-grid" id="schedule-grid-container">
+                    <!-- Cards will be dynamically filtered/rendered via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive BMI Calculator Section -->
+    <section id="bmi" class="bmi-section">
+        <div class="section-container">
+            <div class="bmi-grid">
+                <div class="bmi-content">
+                    <span class="section-subtitle">FITNESS METRIC</span>
+                    <h2 class="section-title">CALCULATE YOUR BODY MASS INDEX (BMI)</h2>
+                    <p class="bmi-text">Your Body Mass Index (BMI) is a quick indicator of healthy weight relative to height. Use this tool to discover your baseline, and check our guidelines to see what target plan is ideal for you.</p>
+                    
+                    <div class="bmi-reference-table">
+                        <div class="ref-row">
+                            <span class="ref-label">BMI Range</span>
+                            <span class="ref-value header-val">Status Classification</span>
+                        </div>
+                        <div class="ref-row">
+                            <span class="ref-label">Below 18.5</span>
+                            <span class="ref-value underweight">Underweight (Needs Mass Program)</span>
+                        </div>
+                        <div class="ref-row">
+                            <span class="ref-label">18.5 – 24.9</span>
+                            <span class="ref-value healthy">Normal / Healthy Weight</span>
+                        </div>
+                        <div class="ref-row">
+                            <span class="ref-label">25.0 – 29.9</span>
+                            <span class="ref-value overweight">Overweight (Needs Shred Program)</span>
+                        </div>
+                        <div class="ref-row">
+                            <span class="ref-label">30.0 and Above</span>
+                            <span class="ref-value obese">Obese Class (Needs Intense Cardio)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculator Card Widget -->
+                <div class="bmi-card">
+                    <h3 class="bmi-card-title">BMI Calculator</h3>
+                    
+                    <!-- Metric / Imperial Selector Toggle -->
+                    <div class="bmi-unit-toggle">
+                        <button class="unit-btn active" id="unit-metric">Metric (kg/cm)</button>
+                        <button class="unit-btn" id="unit-imperial">Imperial (lbs/in)</button>
+                    </div>
+
+                    <form id="bmi-form" class="bmi-form">
+                        <!-- Inputs for Metric -->
+                        <div class="input-group" id="metric-inputs">
+                            <div class="form-control">
+                                <label for="weight-metric">Weight (kg)</label>
+                                <input type="number" id="weight-metric" placeholder="e.g. 75" min="10" max="300" required>
+                            </div>
+                            <div class="form-control">
+                                <label for="height-metric">Height (cm)</label>
+                                <input type="number" id="height-metric" placeholder="e.g. 175" min="50" max="250" required>
+                            </div>
+                        </div>
+
+                        <!-- Inputs for Imperial (Hidden by default) -->
+                        <div class="input-group hidden" id="imperial-inputs">
+                            <div class="form-control">
+                                <label for="weight-imperial">Weight (lbs)</label>
+                                <input type="number" id="weight-imperial" placeholder="e.g. 165" min="20" max="700">
+                            </div>
+                            <div class="form-control">
+                                <label for="height-feet">Height (Feet)</label>
+                                <input type="number" id="height-feet" placeholder="Ft" min="1" max="8">
+                            </div>
+                            <div class="form-control">
+                                <label for="height-inches">Height (Inches)</label>
+                                <input type="number" id="height-inches" placeholder="In" min="0" max="11">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Calculate My BMI <i class="fa-solid fa-calculator"></i></button>
+                    </form>
+
+                    <!-- Calculator Results Panel -->
+                    <div class="bmi-result-panel hidden" id="bmi-result-panel">
+                        <div class="result-number-box">
+                            <span class="result-num-label">Your BMI</span>
+                            <span class="result-number" id="result-bmi-val">24.2</span>
+                        </div>
+                        <div class="result-feedback">
+                            <h4 class="feedback-title">Classification: <span id="result-class" class="healthy">Healthy</span></h4>
+                            <p class="feedback-text" id="result-desc">Great job! You have a healthy body weight. Maintain your shape by joining our Strength & Cardio conditioning classes.</p>
+                        </div>
+                        
+                        <!-- Visual Gauge Bar -->
+                        <div class="gauge-container">
+                            <div class="gauge-bar">
+                                <div class="gauge-pointer" id="gauge-pointer" style="left: 50%;"></div>
+                            </div>
+                            <div class="gauge-labels">
+                                <span>15</span>
+                                <span>18.5</span>
+                                <span>25</span>
+                                <span>30</span>
+                                <span>40</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-secondary btn-block btn-sm" id="btn-recalculate">Recalculate</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Plans Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">PRICING TABLES</span>
+                <h2 class="section-title text-center">MEMBERSHIP TIERS FOR EVERY LEVEL</h2>
+                <div class="section-divider"></div>
+
+                <!-- Billing Cycle Switcher -->
+                <div class="pricing-toggle-container">
+                    <span class="toggle-label" id="label-monthly">Monthly</span>
+                    <button class="pricing-toggle-switch" id="pricing-toggle-switch" aria-label="Toggle annual pricing">
+                        <span class="switch-ball"></span>
+                    </button>
+                    <span class="toggle-label" id="label-yearly">Annually <span class="discount-badge">Save 20%</span></span>
+                </div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Plan 1 -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">Basic Core</h3>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="price-num" data-monthly="29" data-yearly="23">29</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <p class="plan-desc">Perfect for self-motivated lifters who want high-quality equipment access.</p>
+                    <div class="plan-divider"></div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> Unlimited Gym Floor Access</li>
+                        <li><i class="fa-solid fa-check"></i> Premium Locker Rooms & Showers</li>
+                        <li><i class="fa-solid fa-check"></i> Standard Weight & Cardio areas</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Group Fitness Classes</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> 1-on-1 Personal Coaching</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Sauna & Recovery Spa rooms</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary btn-block btn-join" data-plan="Basic Core">Get Started</a>
+                </div>
+
+                <!-- Plan 2 (Featured) -->
+                <div class="pricing-card featured">
+                    <div class="card-ribbon">POPULAR</div>
+                    <h3 class="plan-name">Elite Power</h3>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="price-num" data-monthly="59" data-yearly="47">59</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <p class="plan-desc">Designed for serious results with class access and recovery options.</p>
+                    <div class="plan-divider"></div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> 24/7 Access to All Gym Areas</li>
+                        <li><i class="fa-solid fa-check"></i> Unlimited Dynamic Group Classes</li>
+                        <li><i class="fa-solid fa-check"></i> 1x Fitness Consultation per Month</li>
+                        <li><i class="fa-solid fa-check"></i> Sauna & Infrared Cabin Access</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> 1-on-1 Private Training</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> VIP Lounge & Meal Delivery</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-block btn-join" data-plan="Elite Power">Join Elite</a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">VIP Athlete</h3>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="price-num" data-monthly="99" data-yearly="79">99</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <p class="plan-desc">The ultimate all-inclusive experience with personalized coaching and premium recovery.</p>
+                    <div class="plan-divider"></div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> 24/7 Keycard Access + VIP Locker</li>
+                        <li><i class="fa-solid fa-check"></i> Unlimited Classes + VIP Reservations</li>
+                        <li><i class="fa-solid fa-check"></i> Weekly 1-on-1 Personal Coaching</li>
+                        <li><i class="fa-solid fa-check"></i> Full Recovery Zone (Sauna + Cryo)</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Nutrition & Weekly Meal Plans</li>
+                        <li><i class="fa-solid fa-check"></i> Complimentary Protein Shakes Bar</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary btn-block btn-join" data-plan="VIP Athlete">Go Executive</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Trainers Section -->
+    <section id="trainers" class="trainers-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">ELITE COACHES</span>
+                <h2 class="section-title text-center">MEET YOUR PERFORMANCE TEAM</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card">
+                    <div class="trainer-image-box">
+                        <img src="assets/trainer-1.png" alt="Coach Alex Carter" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" aria-label="Trainer Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Trainer Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="Trainer YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">Head Strength Coach</span>
+                        <h3 class="trainer-name">Alex Carter</h3>
+                        <p class="trainer-bio">Former powerlifter with 10+ years experience coaching athletic performance and hypertrophy.</p>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 -->
+                <div class="trainer-card">
+                    <div class="trainer-image-box">
+                        <img src="assets/trainer-2.png" alt="Coach Sarah Jenkins" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" aria-label="Trainer Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Trainer Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="Trainer LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">Yoga & Mobility Specialist</span>
+                        <h3 class="trainer-name">Sarah Jenkins</h3>
+                        <p class="trainer-bio">Certified Vinyasa yoga instructor and kinesiologist helping athletes optimize range of motion and joint longevity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">MEMBER STORIES</span>
+                <h2 class="section-title text-center">WHAT OUR COMMUNITY SAYS</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="testimonial-slider-container">
+                <div class="testimonial-slider" id="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Pulse completely changed my outlook on training. The atmosphere is unmatched—everyone is working hard, and the coaching is elite. I dropped 8% body fat and doubled my deadlift in 6 months!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Marcus Vance</span>
+                            <span class="author-status">Elite Power Member</span>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"I love the yoga and mobility classes here. Combining high-intensity training with Sarah's mobility sessions has kept me completely injury-free. Plus, the saunas are fantastic!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Jessica Rhyne</span>
+                            <span class="author-status">VIP Athlete Member</span>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The BMI Calculator on their site pointed me to the Shred program, and Coach Alex modified it to my goals. The 24/7 keycard access means I can lift at 5 AM before my shift. Incredible gym!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">David Chen</span>
+                            <span class="author-status">Basic Core Member</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="control-btn prev" id="slider-prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="control-btn next" id="slider-next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <span class="section-subtitle">CONNECT WITH US</span>
+                    <h2 class="section-title">START YOUR TRANSFORMATIONAL JOURNEY</h2>
+                    <p class="contact-desc">Have questions about our pricing, equipment, or want to schedule a tour? Drop us a line. Our team will get back to you within 12 hours.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>102 Performance Boulevard, Fitness District, NY 10001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Call/WhatsApp</h4>
+                                <p>+1 (555) 890-3482</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Enquiries</h4>
+                                <p>join@pulsefitness.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" aria-label="Pulse Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Pulse Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Pulse YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Pulse Threads"><i class="fa-brands fa-threads"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <div class="contact-form-card">
+                    <h3 class="form-card-title">Book a Free Session</h3>
+                    <p class="form-card-subtitle">Claim your 3-day guest pass or select a plan</p>
+                    
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group-row">
+                            <div class="form-control">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-control">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-control">
+                            <label for="contact-interest">Membership Plan of Interest</label>
+                            <select id="contact-interest">
+                                <option value="free-pass">3-Day Guest Pass (Free)</option>
+                                <option value="Basic Core">Basic Core ($29/mo)</option>
+                                <option value="Elite Power">Elite Power ($59/mo)</option>
+                                <option value="VIP Athlete">VIP Athlete ($99/mo)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-control">
+                            <label for="contact-message">Message (Optional)</label>
+                            <textarea id="contact-message" rows="4" placeholder="Tell us about your fitness goals or questions..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="btn-submit-contact">Claim Pass & Register <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+
+                    <!-- Success Message Display (Hidden by default) -->
+                    <div class="form-success-message hidden" id="form-success-box">
+                        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h4 class="success-title">Registration Successful!</h4>
+                        <p class="success-text">Thank you, <strong id="success-user-name">John Doe</strong>! We have emailed your 3-day pass details to <strong id="success-user-email">john@example.com</strong>. Show this email at the front desk when you arrive.</p>
+                        <button class="btn btn-secondary btn-sm" id="btn-reset-form">Register Another User</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="section-container footer-grid">
+                <div class="footer-about">
+                    <span class="logo">PULSE<span class="accent-dot">.</span></span>
+                    <p class="footer-desc">Premium fitness facility designed to build strength, endurance, and elite recovery practices. We are committed to your long-term athletic growth.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#features">Amenities</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#bmi">BMI Calculator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li><span>Monday - Friday:</span> <span>5:00 AM - 11:00 PM</span></li>
+                        <li><span>Saturday:</span> <span>6:00 AM - 9:00 PM</span></li>
+                        <li><span>Sunday:</span> <span>8:00 AM - 6:00 PM</span></li>
+                        <li><span class="highlight-hours">Keycard Entry (Elite/VIP):</span> <span>24/7 Access</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="section-container bottom-container">
+                <p class="copyright">&copy; 2026 Pulse Fitness & Performance. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
